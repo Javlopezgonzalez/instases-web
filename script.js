@@ -34,12 +34,3 @@ nav?.querySelectorAll("a").forEach((link) => link.addEventListener("click", () =
   menuButton?.setAttribute("aria-expanded", "false");
 }));
 
-document.querySelector("#contactForm")?.addEventListener("submit", (event) => {
-  event.preventDefault();
-  const data = new FormData(event.currentTarget);
-  const subject = encodeURIComponent("Consulta desde la web de Instases");
-  const body = encodeURIComponent(
-    `Nombre: ${data.get("name")}\nCorreo: ${data.get("email")}\nInterés: ${data.get("interest")}\n\n${data.get("message")}`
-  );
-  window.location.href = `mailto:?subject=${subject}&body=${body}`;
-});
