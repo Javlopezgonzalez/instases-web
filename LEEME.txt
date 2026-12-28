@@ -1,31 +1,16 @@
-INSTASES — NUEVA PROPUESTA WEB
+INSTASES — ACTUALIZACIÓN EXCLUSIVA DE PLANES
 
-ARCHIVOS
-- index.html: contenido y estructura completa.
-- styles.css: diseño adaptable a escritorio, tablet y móvil.
-- script.js: menú móvil y animaciones de aparición.
-- assets/: logos utilizados por la página.
+IMPORTANTE: esta versión conserva la portada con el logo en movimiento y todo el diseño, las secciones, las animaciones y el contacto de la versión anterior.
 
-DISEÑO
-- Portada verde profundo con logo de tamaño mediano y movimiento suave.
-- El logo del encabezado se presenta como wordmark para evitar recortes.
-- Paleta verde, dorado, burdeos y crema.
-- Secciones separadas, jerarquía tipográfica y espacios amplios.
-- Método INSTASES con las cinco etapas originales.
-- Dos líneas de servicios: INSTASES SOCIAL e INSTASES PROYECTOS.
-
-PUBLICACIÓN EN GITHUB PAGES
+Para actualizar tu web:
 1. Descomprime este ZIP.
-2. En el repositorio instases-web, abre la rama main.
-3. Sube index.html, styles.css y script.js a la raíz del repositorio.
-4. Sube también la carpeta assets completa, conservando sus nombres.
-5. Si GitHub pregunta por reemplazar archivos existentes, confirma el reemplazo.
-6. Pulsa Commit changes y espera el despliegue de GitHub Pages.
+2. En GitHub, abre el repositorio instases-web.
+3. Reemplaza ÚNICAMENTE el archivo index.html que está en la raíz.
+4. No reemplaces styles.css, script.js ni los logos. No cambies nada más.
+5. Confirma con Commit changes.
 
-NOTAS DE CONTENIDO
-- Presencia: promoción enero y febrero de 2027. Se indica que en marzo se puede continuar con Crecimiento ($180.000/mes); la continuidad se coordina con el cliente.
-- Crecimiento ($180.000) se muestra disponible desde ahora.
-- Posicionamiento ($350.000) se presenta con alcance sujeto a propuesta según el proyecto.
-- No se menciona el uso de IA.
-- La producción audiovisual queda sujeta a ubicación y coordinación.
-- Los datos de contacto se mantienen: WhatsApp +56 9 6895 9863 y correo instases.spa@gmail.com.
+Los planes actualizados son:
+INSTASES SOCIAL: Presencia $50.000 (promoción enero-febrero 2027), Crecimiento $180.000 y Posicionamiento $350.000.
+INSTASES PROYECTOS: Orientación $90.000 por sesión, Acompañamiento $260.000 al mes y Desarrollo Integral $750.000 al mes.
+
+El plan Presencia presenta la continuidad hacia Crecimiento desde marzo como una opción, no como un cobro automático.
