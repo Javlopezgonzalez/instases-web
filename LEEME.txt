@@ -1,18 +1,31 @@
-INSTASES — VERSIÓN LIMPIA
-==========================
-Carpeta independiente con una estructura más simple y espaciosa.
+INSTASES — NUEVA PROPUESTA WEB
 
-CAMBIOS
-- Logo Instases pequeño en la esquina superior izquierda; al pulsarlo vuelve al inicio.
-- Se integran las tres variantes de logo que compartiste:
-  * logo-verde.webp: cabecera e inicio.
-  * logo-burdeos.webp: pie de página.
-  * logo-claro.png: variante clara disponible en assets.
-- Menos texto, más espacio entre secciones y tipografía con tamaños controlados.
-- Menú móvil y animaciones suaves.
-- No se muestran planes ni precios en esta portada.
+ARCHIVOS
+- index.html: contenido y estructura completa.
+- styles.css: diseño adaptable a escritorio, tablet y móvil.
+- script.js: menú móvil y animaciones de aparición.
+- assets/: logos utilizados por la página.
 
-PUBLICACIÓN
-La carpeta todavía no se ha subido a GitHub Pages. Revisa localmente y luego copia el contenido completo al repositorio, conservando la carpeta assets.
+DISEÑO
+- Portada verde profundo con logo de tamaño mediano y movimiento suave.
+- El logo del encabezado se presenta como wordmark para evitar recortes.
+- Paleta verde, dorado, burdeos y crema.
+- Secciones separadas, jerarquía tipográfica y espacios amplios.
+- Método INSTASES con las cinco etapas originales.
+- Dos líneas de servicios: INSTASES SOCIAL e INSTASES PROYECTOS.
 
-Antes de publicar, confirma que WhatsApp y correo siguen siendo los datos correctos.
+PUBLICACIÓN EN GITHUB PAGES
+1. Descomprime este ZIP.
+2. En el repositorio instases-web, abre la rama main.
+3. Sube index.html, styles.css y script.js a la raíz del repositorio.
+4. Sube también la carpeta assets completa, conservando sus nombres.
+5. Si GitHub pregunta por reemplazar archivos existentes, confirma el reemplazo.
+6. Pulsa Commit changes y espera el despliegue de GitHub Pages.
+
+NOTAS DE CONTENIDO
+- Presencia: promoción enero y febrero de 2027. Se indica que en marzo se puede continuar con Crecimiento ($180.000/mes); la continuidad se coordina con el cliente.
+- Crecimiento ($180.000) se muestra disponible desde ahora.
+- Posicionamiento ($350.000) se presenta con alcance sujeto a propuesta según el proyecto.
+- No se menciona el uso de IA.
+- La producción audiovisual queda sujeta a ubicación y coordinación.
+- Los datos de contacto se mantienen: WhatsApp +56 9 6895 9863 y correo instases.spa@gmail.com.

@@ -1,36 +1,21 @@
-const intro = document.querySelector(".intro");
-window.addEventListener("load", () => {
-  window.setTimeout(() => intro?.classList.add("done"), 1400);
-});
-
-const revealObserver = new IntersectionObserver((entries) => {
-  entries.forEach((entry) => {
-    if (entry.isIntersecting) {
-      entry.target.classList.add("visible");
-      revealObserver.unobserve(entry.target);
-    }
+const toggle=document.querySelector('.menu-button');
+const nav=document.querySelector('.navigation');
+if(toggle&&nav){
+  toggle.addEventListener('click',()=>{
+    const opened=nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded',String(opened));
+    toggle.textContent=opened?'×':'☰';
   });
-}, { threshold: 0.12 });
-document.querySelectorAll(".reveal").forEach((element) => revealObserver.observe(element));
-
-document.querySelectorAll(".details-button").forEach((button) => {
-  button.addEventListener("click", () => {
-    const panel = button.nextElementSibling;
-    const expanded = panel.classList.toggle("open");
-    button.setAttribute("aria-expanded", String(expanded));
-    button.querySelector("span").textContent = expanded ? "−" : "＋";
-  });
-});
-
-const menuButton = document.querySelector(".menu-button");
-const nav = document.querySelector(".nav");
-menuButton?.addEventListener("click", () => {
-  const expanded = nav.classList.toggle("open");
-  menuButton.setAttribute("aria-expanded", String(expanded));
-  menuButton.setAttribute("aria-label", expanded ? "Cerrar menú" : "Abrir menú");
-});
-nav?.querySelectorAll("a").forEach((link) => link.addEventListener("click", () => {
-  nav.classList.remove("open");
-  menuButton?.setAttribute("aria-expanded", "false");
-}));
-
+  nav.querySelectorAll('a').forEach(link=>link.addEventListener('click',()=>{
+    nav.classList.remove('open');
+    toggle.setAttribute('aria-expanded','false');
+    toggle.textContent='☰';
+  }));
+}
+const revealItems=document.querySelectorAll('.section-label,.intro-grid,.audience-grid article,.method-heading,.method-list article,.services-intro-grid,.service-links a,.plan-heading,.plan-card,.closing-band p,.contact-main');
+if('IntersectionObserver' in window){
+  const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{
+    if(entry.isIntersecting){entry.target.classList.add('is-visible');observer.unobserve(entry.target);}
+  }),{threshold:.1});
+  revealItems.forEach(item=>{item.classList.add('reveal');observer.observe(item);});
+}else{revealItems.forEach(item=>item.classList.add('is-visible'));}
