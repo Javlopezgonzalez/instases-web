@@ -1,4 +1,36 @@
-const toggle=document.querySelector('.menu-button');const nav=document.querySelector('.navigation');
-if(toggle&&nav){toggle.addEventListener('click',()=>{const opened=nav.classList.toggle('open');toggle.setAttribute('aria-expanded',String(opened));toggle.textContent=opened?'×':'☰';});nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');toggle.setAttribute('aria-expanded','false');toggle.textContent='☰';}));}
-const revealItems=document.querySelectorAll('.section-label,.intro-layout,.services-heading,.service-card,.statement p,.contact-main');
-if('IntersectionObserver'in window){const io=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('is-visible');io.unobserve(e.target);}}),{threshold:.12});revealItems.forEach(el=>{el.classList.add('reveal');io.observe(el);});}else{revealItems.forEach(el=>el.classList.add('is-visible'));}
+const intro = document.querySelector(".intro");
+window.addEventListener("load", () => {
+  window.setTimeout(() => intro?.classList.add("done"), 1400);
+});
+
+const revealObserver = new IntersectionObserver((entries) => {
+  entries.forEach((entry) => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add("visible");
+      revealObserver.unobserve(entry.target);
+    }
+  });
+}, { threshold: 0.12 });
+document.querySelectorAll(".reveal").forEach((element) => revealObserver.observe(element));
+
+document.querySelectorAll(".details-button").forEach((button) => {
+  button.addEventListener("click", () => {
+    const panel = button.nextElementSibling;
+    const expanded = panel.classList.toggle("open");
+    button.setAttribute("aria-expanded", String(expanded));
+    button.querySelector("span").textContent = expanded ? "−" : "＋";
+  });
+});
+
+const menuButton = document.querySelector(".menu-button");
+const nav = document.querySelector(".nav");
+menuButton?.addEventListener("click", () => {
+  const expanded = nav.classList.toggle("open");
+  menuButton.setAttribute("aria-expanded", String(expanded));
+  menuButton.setAttribute("aria-label", expanded ? "Cerrar menú" : "Abrir menú");
+});
+nav?.querySelectorAll("a").forEach((link) => link.addEventListener("click", () => {
+  nav.classList.remove("open");
+  menuButton?.setAttribute("aria-expanded", "false");
+}));
+
