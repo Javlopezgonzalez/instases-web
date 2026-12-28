@@ -1,0 +1,18 @@
+INSTASES — VERSIÓN CON TRES PLANES POR LÍNEA
+
+INSTASES SOCIAL
+- Presencia: $50.000 mensuales, promoción enero-febrero 2027.
+- Crecimiento: $180.000 mensuales.
+- Posicionamiento: $350.000 mensuales.
+
+INSTASES PROYECTOS
+- Orientación: $90.000 por sesión/diagnóstico.
+- Acompañamiento: $260.000 mensuales.
+- Desarrollo Integral: $750.000 mensuales.
+
+En Proyectos, Orientación es una sesión de diagnóstico y hoja de ruta; los otros dos son acompañamiento mensual.
+El apoyo en marcas y patentes es guía para reunir y completar antecedentes; no incluye representación legal ni garantiza el registro.
+
+Para publicar, reemplaza en la raíz del repositorio:
+index.html, styles.css y script.js.
+Conserva los archivos de logo en la raíz.
