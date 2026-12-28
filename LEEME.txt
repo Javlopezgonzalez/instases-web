@@ -1,25 +1,18 @@
-INSTASES — NUEVA PROPUESTA WEB
-================================
+INSTASES — VERSIÓN LIMPIA
+==========================
+Carpeta independiente con una estructura más simple y espaciosa.
 
-Esta carpeta es una versión nueva e independiente. No reemplaza ni modifica la versión anterior.
+CAMBIOS
+- Logo Instases pequeño en la esquina superior izquierda; al pulsarlo vuelve al inicio.
+- Se integran las tres variantes de logo que compartiste:
+  * logo-verde.webp: cabecera e inicio.
+  * logo-burdeos.webp: pie de página.
+  * logo-claro.png: variante clara disponible en assets.
+- Menos texto, más espacio entre secciones y tipografía con tamaños controlados.
+- Menú móvil y animaciones suaves.
+- No se muestran planes ni precios en esta portada.
 
-ARCHIVOS
-- index.html: estructura y contenido.
-- styles.css: diseño adaptable, animaciones y estilos.
-- script.js: menú móvil y apariciones al desplazarse.
-- assets/instases-logo-transparente.png: versión sin fondo del logo compartido.
+PUBLICACIÓN
+La carpeta todavía no se ha subido a GitHub Pages. Revisa localmente y luego copia el contenido completo al repositorio, conservando la carpeta assets.
 
-VISTA PREVIA
-Abre index.html en un navegador. Se recomienda conexión a internet para cargar las tipografías de Google Fonts.
-
-PUBLICACIÓN EN GITHUB PAGES
-1. Revisa primero la carpeta localmente.
-2. Cuando esté aprobada, copia el contenido de esta carpeta al repositorio instases-web.
-3. Mantén la estructura de carpetas, especialmente assets/.
-4. Espera la actualización de GitHub Pages.
-
-IMPORTANTE
-- La web todavía no está publicada ni subida a GitHub.
-- Los planes y precios no se incluyen en esta versión; primero se presenta la propuesta de valor y las dos líneas de trabajo.
-- Los datos de contacto incluidos corresponden a los que se habían usado en la versión anterior; verifica que sigan vigentes antes de publicar.
-- El logo se procesó desde la imagen facilitada para retirar el fondo teal y conservar los trazos dorados. Revisa el resultado sobre el fondo de la web.
+Antes de publicar, confirma que WhatsApp y correo siguen siendo los datos correctos.
