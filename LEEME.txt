@@ -1,18 +1,25 @@
-INSTASES — VERSIÓN CON TRES PLANES POR LÍNEA
+INSTASES — NUEVA PROPUESTA WEB
+================================
 
-INSTASES SOCIAL
-- Presencia: $50.000 mensuales, promoción enero-febrero 2027.
-- Crecimiento: $180.000 mensuales.
-- Posicionamiento: $350.000 mensuales.
+Esta carpeta es una versión nueva e independiente. No reemplaza ni modifica la versión anterior.
 
-INSTASES PROYECTOS
-- Orientación: $90.000 por sesión/diagnóstico.
-- Acompañamiento: $260.000 mensuales.
-- Desarrollo Integral: $750.000 mensuales.
+ARCHIVOS
+- index.html: estructura y contenido.
+- styles.css: diseño adaptable, animaciones y estilos.
+- script.js: menú móvil y apariciones al desplazarse.
+- assets/instases-logo-transparente.png: versión sin fondo del logo compartido.
 
-En Proyectos, Orientación es una sesión de diagnóstico y hoja de ruta; los otros dos son acompañamiento mensual.
-El apoyo en marcas y patentes es guía para reunir y completar antecedentes; no incluye representación legal ni garantiza el registro.
+VISTA PREVIA
+Abre index.html en un navegador. Se recomienda conexión a internet para cargar las tipografías de Google Fonts.
 
-Para publicar, reemplaza en la raíz del repositorio:
-index.html, styles.css y script.js.
-Conserva los archivos de logo en la raíz.
+PUBLICACIÓN EN GITHUB PAGES
+1. Revisa primero la carpeta localmente.
+2. Cuando esté aprobada, copia el contenido de esta carpeta al repositorio instases-web.
+3. Mantén la estructura de carpetas, especialmente assets/.
+4. Espera la actualización de GitHub Pages.
+
+IMPORTANTE
+- La web todavía no está publicada ni subida a GitHub.
+- Los planes y precios no se incluyen en esta versión; primero se presenta la propuesta de valor y las dos líneas de trabajo.
+- Los datos de contacto incluidos corresponden a los que se habían usado en la versión anterior; verifica que sigan vigentes antes de publicar.
+- El logo se procesó desde la imagen facilitada para retirar el fondo teal y conservar los trazos dorados. Revisa el resultado sobre el fondo de la web.
